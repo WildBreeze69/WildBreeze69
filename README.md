@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sup, I'm WildBreeze69
 
-<!--
-**WildBreeze69/WildBreeze69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer. Creating with code.
 
-Here are some ideas to get you started:
+> Hello there! I'm a programmer who enjoys basketball. Enjoys writing TypeScript & React. ⚡ 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Exploring self-hosting; Building a Rust rewrite of something; Learning OCaml and Scala.
+
+**What are you interested in?**
+Mostly APIs, debugging and developer tooling.
+
+**Which languages do you speak?**
+Speaks Indonesian.
+
+**What do you work with?**
+Python, Python, Go & Rust, JavaScript & React, TypeScript, Scala, OCaml.
+
+**What do you do?**
+I'm a DevOps engineer. Programmer by day, tinkerer by night. Based in Salt Lake City.
